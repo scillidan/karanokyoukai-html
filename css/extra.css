@@ -1,6 +1,6 @@
-@import url('https://cdn.jsdelivr.net/gh/scillidan/fonts@1.0.0/serve/noticia-text.css');
+@import url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/css/openmono/openmono.css');
 
 :root {
-    font-family: 'Noticia Text';
+    font-family: 'OpenMono';
     font-weight: 400;
 }
